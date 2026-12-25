@@ -1,15 +1,13 @@
 # Lithium-Ion Conductivity Prediction Using Machine Learning
 
 ## Project Overview
-
-Solid-state electrolytes are an important area of research in the development of next-generation lithium-ion batteries. However, predicting their ionic conductivity can be challenging because of the influence of material composition, temperature and underlying chemical properties.
+Solid-state electrolytes are an important area of research in the development of next-generation lithium-ion batteries for various reasons such asl enhancing their safety, increasing energy density as well as expanding operating temperature range and lifespan. However, predicting their ionic conductivity can be challenging because of the influence of material composition, temperature and underlying chemical properties.
 
 This project explores how machine learning can be used to predict the lithium-ion conductivity of solid-state electrolyte materials using their chemical composition and experimental conditions.
 
 The aim is to develop, train and evaluate different machine learning models to investigate how accurately conductivity can be predicted from available material data.
 
 ## Project Objectives
-
 - investigate and prepare datasets containing experimental lithium-ion conductivity measurements
 - clean and process the data to make it suitable for machine learning
 - extract meaningful numerical features from material compositions
@@ -19,8 +17,7 @@ The aim is to develop, train and evaluate different machine learning models to i
 - develop a tool capable of predicting conductivity for new material compositions
 
 ## Methodology
-
-The project will follow eight main stages:
+The project will follow 8 main stages:
 
 1. **Dataset Inspection** – identify and investigate suitable datasets, understanding their structure, measurements and available material properties
 
@@ -39,7 +36,6 @@ The project will follow eight main stages:
 8. **Prediction Tool** – develop a tool capable of generating conductivity predictions for new material compositions and temperatures
 
 ## Technologies and Libraries
-
 **Development Environment**
 - **Jupyter Notebook** – development, experimentation and documentation
 - **VS Code** – project development and version control through Git and GitHub
@@ -62,5 +58,4 @@ additional libraries may be introduced as the project develops!
 The repository will be organised into separate notebooks for each stage of the project, alongside datasets, trained models and results
 
 ## Project Status
-
 Currently setting up the project and preparing the datasets for inspection. The data preparation, feature engineering and modelling stages will follow as the project develops
