@@ -63,4 +63,4 @@ The repository will be organised into separate notebooks for each stage of the p
 
 ## Project Status
 
-Currently setting up the project and preparing the datasets for inspection. The data preparation, feature engineering and modelling stages will follow as the project develops.
+Currently setting up the project and preparing the datasets for inspection. The data preparation, feature engineering and modelling stages will follow as the project develops
